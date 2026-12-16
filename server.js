@@ -16,7 +16,7 @@ const io = new Server(httpServer, {
   },
 });
 
-const PORT = 3000;
+const PORT = Number(process.env.PORT ?? 3000);
 
 // Serve public static assets
 app.use(express.static(path.join(__dirname, 'public')));
