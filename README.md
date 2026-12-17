@@ -1,8 +1,8 @@
 # Exploding Kittens Browser Prototype
 
-The project version is in [package.json](package.json).
-
 A fan-made browser card game experiment with an interactive tabletop, multiplayer rooms, and bot players.
+
+[Source release v0.1.0](https://github.com/Ayaan-M-Khan/Exploding-Kittens/releases/tag/v0.1.0) · [Package metadata](package.json)
 
 ## Run locally
 
