@@ -8,7 +8,7 @@ Run from the root unless noted. These worked when this file was written, except 
 
 | What | Command | Notes |
 |---|---|---|
-| Install | `bun install --frozen-lockfile` | The README's `npm install` fails with ERESOLVE |
+| Install | `npm install` | `bun install --frozen-lockfile` works too |
 | Run | `npm start` | `http://localhost:3000`, or set `PORT` |
 | Syntax check | `npm run build` | Only checks `server.js`. `lint` does the same |
 
